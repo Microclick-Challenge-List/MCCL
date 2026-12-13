@@ -2,12 +2,18 @@
     "id": 65445132,
     "name": "hi hello whaddup hey",
     "author": "zHowie",
-    "creators": ["zHowie"],
-    "verifier": "ClawBuckle",
-    "verification": "https://youtu.be/KZraS-_QQa0",
+    "creators": [],
+    "verifier": "zHowie",
+    "verification": "https://youtu.be/MhDcOHzdX5A",
     "percentToQualify": "100",
     "fps": "Any",
     "records": [
+        {
+            "user": "ClawBuckle",
+            "link": "https://youtu.be/KZraS-_QQa0",
+            "hz": "60",
+            "percent": 100
+        },
         {
             "user": "chrissyxh",
             "link": "https://youtu.be/m0zt9tr_2ys",
