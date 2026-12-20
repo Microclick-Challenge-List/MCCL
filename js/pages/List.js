@@ -173,7 +173,8 @@ export default {
                         <a style="color: #03bafc" href="https://sites.google.com/view/microclickchallenges">Micro Click Challenges</a>
                     </p>
                     <p>
-                        The MCCL Hardware Outrage: (soon!)
+                        The MCCL Hardware Outrage:
+                        <a style="color: #03bafc" href="https://sites.google.com/view/microclickchallengeslist">MCCL</a>
                     </p>
                 </div>
             </div>
