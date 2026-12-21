@@ -21,6 +21,12 @@
             "hz": "60",
             "percent": 100,
             "mobile": "true"
+        },
+        {
+            "user": "chrisyxh",
+            "link": "https://youtu.be/x1xehHBiHN4",
+            "hz": "360",
+            "percent": 100
         }
     ]
 }
