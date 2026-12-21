@@ -51,6 +51,13 @@
             "hz": "60",
             "percent": 100,
             "mobile": "true"
+        },
+        {
+            "user": "Dan",
+            "link": "https://discord.com/channels/781250898142691329/829815756396429312/1467585645018087646",
+            "hz": "60",
+            "percent": 100,
+            "mobile": "true"
         }
     ]
 }
