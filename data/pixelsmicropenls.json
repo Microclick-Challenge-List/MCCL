@@ -33,6 +33,12 @@
             "hz": "60",
             "percent": 100,
             "mobile": "true"
+        },
+        {
+            "user": "PurpleSpace",
+            "link": "https://discord.com/channels/781250898142691329/829815756396429312/1468814739395313726",
+            "hz": "60",
+            "percent": 100,
         }
     ]
 }
