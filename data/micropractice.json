@@ -103,6 +103,13 @@
             "link": "https://youtu.be/WfkM0vsFMs0",
             "hz": "360",
             "percent": 100
+        },
+        {
+            "user": "Dan",
+            "link": "https://discord.com/channels/781250898142691329/829815756396429312/1467577624577572947",
+            "hz": "60",
+            "percent": 100,
+            "mobile": "true"
         }
     ]
 }
