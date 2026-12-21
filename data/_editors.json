@@ -6,11 +6,6 @@
     },
     {
         "role": "owner",
-        "name": "PurpleSpace",
-        "link": "https://www.youtube.com/@PurpleSpace-_-A"
-    },
-    {
-        "role": "owner",
         "name": "pixel",
         "link": "https://www.youtube.com/@pixelfactorial"
     },
@@ -18,6 +13,11 @@
         "role": "admin",
         "name": "ThiccemMcsnickems",
         "link": "https://www.youtube.com/@user"
+    },
+    {
+        "role": "admin",
+        "name": "PurpleSpace",
+        "link": "https://www.youtube.com/@PurpleSpace-_-A"
     },
     {
         "role": "helper",
