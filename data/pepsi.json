@@ -27,6 +27,12 @@
             "hz": "60",
             "percent": 100,
             "mobile": "true"
+        },
+        {
+            "user": "Ratrice",
+            "link": "https://youtu.be/eyi6p0KnwGs",
+            "hz": "80",
+            "percent": 100
         }
     ]
 }
