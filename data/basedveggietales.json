@@ -6,13 +6,7 @@
     "verifier": "ClawBuckle",
     "verification": "",
     "percentToQualify": "100",
-    "fps": "Any",
+    "fps": "60",
     "records": [
-        {
-            "user": "pixel",
-            "link": "https://youtu.be/QU6oQo9_buc",
-            "hz": "360",
-            "percent": 100
-        }
     ]
 }
