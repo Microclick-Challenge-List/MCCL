@@ -55,6 +55,12 @@
             "hz": "60",
             "percent": 100,
             "mobile": "true"
+        },
+        {
+            "user": "pixel",
+            "link": "https://youtu.be/QU6oQo9_buc",
+            "hz": "360",
+            "percent": 100
         }
     ]
 }
