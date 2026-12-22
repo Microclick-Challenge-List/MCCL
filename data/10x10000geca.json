@@ -45,6 +45,12 @@
             "link": "https://youtu.be/SvwM1cyb9_o",
             "hz": "80",
             "percent": 100
+        },
+        {
+            "user": "tomato",
+            "link": "https://youtu.be/9vaQwOpj1Mk",
+            "hz": "60",
+            "percent": 100
         }
     ]
 }
