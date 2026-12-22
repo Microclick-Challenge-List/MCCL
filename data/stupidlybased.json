@@ -6,7 +6,7 @@
     "verifier": "ClawBuckle",
     "verification": "",
     "percentToQualify": "100",
-    "fps": "Any",
+    "fps": "60",
     "records": [
     ]
 }
