@@ -8,5 +8,11 @@
     "percentToQualify": "100",
     "fps": "60",
     "records": [
+        {
+            "user": "tomato",
+            "link": "https://youtu.be/xJEoC4F-bfM",
+            "hz": "60",
+            "percent": 100
+        }
     ]
 }
