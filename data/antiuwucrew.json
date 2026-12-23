@@ -8,5 +8,11 @@
     "percentToQualify": "100",
     "fps": "60",
     "records": [
+        {
+            "user": "RandomnameGD",
+            "link": "https://discord.com/channels/781250898142691329/829815756396429312/1585336682759331842",
+            "hz": "60",
+            "percent": 100
+        }
     ]
 }
