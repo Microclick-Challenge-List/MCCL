@@ -8,5 +8,11 @@
     "percentToQualify": "100",
     "fps": "60",
     "records": [
+        {
+            "user": "caseoh jr!",
+            "link": "https://www.youtube.com/watch?v=RN6Ou8MbTig",
+            "hz": "60",
+            "percent": 100
+        }
     ]
 }
