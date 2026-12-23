@@ -107,36 +107,6 @@ export default {
                             </li>
                         </ol>
                     </template>
-                    <h3>Information</h3>
-                    <p>
-                        This is the Microclick Challenge List (MCCL) for the game <a style="color: #03bafc" href="https://en.wikipedia.org/wiki/Geometry_Dash">Geometry Dash</a>. This list ranks the top 100 hardest micro-click challenges in the game, focusing on levels that demand extremely precise, short-duration inputs and near-perfect timing.
-                    </p>
-                    <p>
-                        In Geometry Dash, a micro-click does not refer to click strength or pressure. Instead, it describes a very brief tap that is released within a tight frame window. Because the game’s input system is binary, meaning pressed or released, these challenges test a player’s click control, consistency and timing accuracy, often down to a single frame.
-                    </p>
-                    <p>
-                        Micro-click challenges are especially demanding due to the game’s frame-based physics, where holding or releasing input for even one extra frame can dramatically change gameplay. This makes micro-clicks critical in game modes such as wave, robot and ship, where slight differences in input duration can determine success or failure.
-                    </p>
-                    <p>
-                        The challenges on this list are designed to push the limits of human precision, requiring players to master short taps, rapid input control and intense focus. Difficulty is based on factors such as input tightness, consistency requirements, gameplay speed, and overall execution difficulty.
-                    </p>
-                    <p>
-                        This list exists to document, rank and celebrate some of the most mechanically demanding micro-click challenges ever created in Geometry Dash.
-                    </p>
-                    <p>
-                        Additionally, this is version two of the list, introduced alongside updated rules and standards to better reflect modern micro-click challenges.
-                    </p>
-                    <p>
-                        Special credit goes to pixelfactorial for reviving the Microclick Challenge List after it had been inactive for approximately four years. After a long period without updates, the list had effectively been discontinued. As an original moderator, pixelfactorial played a major role in bringing it back, rebuilding its structure, and renewing interest in micro-click challenges within the Geometry Dash community. Their work helped preserve the list’s history while allowing it to continue evolving with modern challenges and updated standards.
-                    </p>
-                    <p>
-                        MCCL is a fan-made project and is not affiliated with, endorsed by, or associated with RobTopGames AB® in any way, similar to other community-run lists such as TSL (The Shitty List) and TLL (The Layout List).
-                    </p>
-                    <p>
-                        List icon PFP by opakue.
-                        Repository owned by pixelfactorial (pixel).
-                    </p>
-                    </template>
                     <h3>Submission Requirements</h3>
                     <p>
                         - Achieved the record without using hacks (anything up to 360 FPS is allowed including Physics Bypass, any usage of CBF is banned).
@@ -161,6 +131,26 @@ export default {
                     </p>
                     <p>
                         - Once a level falls onto the Legacy List, we no longer accept the records for them.
+                    </p>
+                    <h3>Information</h3>
+                    <p>
+                        The Microclick Challenge List (MCCL) is a community-run <a style="color: #03bafc" href="https://en.wikipedia.org/wiki/Geometry_Dash">Geometry Dash</a> list that ranks the top 100 hardest micro-click challenges in the game. Micro-clicks involve performing extremely short taps within precise frame windows, where even a single frame can determine whether an attempt succeeds or fails. These challenges test a player's timing, precision, and consistency across various gamemodes, including Wave, Robot, and Ship.
+                    </p>
+                    <p>
+                        The purpose of the MCCL is to document and rank some of the most difficult micro-click challenges in Geometry Dash. Rankings are determined by several factors, including input tightness, consistency, gameplay speed, and overall execution difficulty. The challenges featured on the list are intended to push the limits of human precision and demonstrate the level of control required to complete them.
+                    </p>
+                    <p>
+                        Originally established in 2020, the list eventually became inactive and remained that way for approximately four years. It has now returned with Version 2, introducing revised rules and standards to better reflect the current state of micro-click challenges. These changes also include stricter regulations against hardware abuse, such as using external devices or software to automate rapid inputs. Any completion or verification found to involve these methods will be automatically rejected.
+                    </p>
+                    <p>
+                        The revival was carried out with opakue's agreement, with special thanks to pixelfactorial for taking the initiative to bring the MCCL back. Their efforts in restoring the list, rebuilding its structure, and helping renew interest in the community have made this new version possible.
+                    </p>
+                    <p>
+                        The MCCL is an independent, fan-made project and is not affiliated with, endorsed by, or associated with RobTopGames AB®. Like other community-maintained projects, including TSL (The Shitty List) and TLL (The Layout List), it is operated independently by members of the Geometry Dash community.
+                    </p>
+                    <p>
+                        List icon PFP by opakue.
+                        Repository owned by pixelfactorial (pixel).
                     </p>
                     </template>
                     <h3>Cascading Menu Links</h3>
