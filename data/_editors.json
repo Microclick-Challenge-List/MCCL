@@ -25,6 +25,11 @@
         "link": "https://www.youtube.com/@Sav_GD"
     },
     {
+        "role": "helper",
+        "name": "tFluffy",
+        "link": "https://www.youtube.com/@tFluffy"
+    },
+    {
         "role": "dev",
         "name": "Prometheus",
         "link": "https://www.youtube.com/@Prometheus_Alt"
