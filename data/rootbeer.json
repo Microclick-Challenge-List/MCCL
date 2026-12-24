@@ -8,5 +8,11 @@
     "percentToQualify": "100",
     "fps": "Any",
     "records": [
+        {
+            "user": "ImSaturnN",
+            "link": "https://discord.com/channels/781250898142691329/829815756396429312/1585448710299713720",
+            "hz": "240",
+            "percent": 100
+        }
     ]
 }
