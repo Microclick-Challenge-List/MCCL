@@ -23,7 +23,13 @@
         {
             "user": "Jaykachu08",
             "link": "https://youtu.be/iBNzCqJOfSo",
-            "hz": "300",
+            "hz": "240",
+            "percent": 100
+        },
+        {
+            "user": "tFluffy",
+            "link": "https://discord.com/channels/781250898142691329/829815756396429312/1584617786762854613",
+            "hz": "240",
             "percent": 100
         }
     ]
