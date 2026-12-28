@@ -171,6 +171,13 @@
             "link": "https://youtu.be/XUURRBzg58s",
             "hz": "60",
             "percent": 100
+        },
+        {
+            "user": "Hyperverse",
+            "link": "https://youtu.be/Edp0ov2xOSE",
+            "hz": "144",
+            "percent": 100,
+            "mobile": "true"
         }
     ]
 }
