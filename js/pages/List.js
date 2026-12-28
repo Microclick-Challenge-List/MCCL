@@ -146,7 +146,7 @@ export default {
                         The revival was carried out with opakue's agreement, with special thanks to pixelfactorial for taking the initiative to bring the MCCL back. Their efforts in restoring the list, rebuilding its structure, and helping renew interest in the community have made this new version possible.
                     </p>
                     <p>
-                        The MCCL is an independent, fan-made project and is not affiliated with, endorsed by, or associated with RobTopGames AB®. Like other community-maintained projects, including TSL (The Shitty List) and TLL (The Layout List), it is operated independently by members of the Geometry Dash community.
+                        The MCCL is an independent, fan-made project and is not affiliated with, endorsed by, or associated with RobTopGames AB®. Like other community-maintained projects, including TSL (The Shitty List), TLL (The Layout List), and DDL (Denouement Demon List), it is operated independently by members of the Geometry Dash community.
                     </p>
                     <p>
                         List icon PFP by opakue.
