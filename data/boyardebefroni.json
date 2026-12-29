@@ -25,6 +25,13 @@
             "link": "https://youtu.be/PCh_Q_LzL6Q",
             "hz": "60",
             "percent": 100
+        },
+        {
+            "user": "Ceskaos",
+            "link": "https://youtu.be/Epm8dTYatHs?si=XrzxRuvPy2W39LCO",
+            "hz": "60",
+            "percent": 100,
+            "mobile": "true"
         }
     ]
 }
