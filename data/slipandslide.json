@@ -8,5 +8,11 @@
     "percentToQualify": "100",
     "fps": "60",
     "records": [
+        {
+            "user": "Jaykachu08",
+            "link": "https://youtu.be/FP8hoKT4cbE",
+            "hz": "60",
+            "percent": 100
+        }
     ]
 }
