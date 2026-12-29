@@ -110,6 +110,12 @@
             "hz": "60",
             "percent": 100,
             "mobile": "true"
+        },
+        {
+            "user": "microwaves69",
+            "link": "https://www.youtube.com/watch?v=Bd2S8V-2wqM",
+            "hz": "60",
+            "percent": 100
         }
     ]
 }
