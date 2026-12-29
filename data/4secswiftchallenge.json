@@ -8,5 +8,11 @@
     "percentToQualify": "100",
     "fps": "Any",
     "records": [
+        {
+            "user": "Ladidady",
+            "link": "https://www.youtube.com/watch?v=hIB-blosv4Y",
+            "hz": "60",
+            "percent": 100
+        }
     ]
 }
